@@ -32,11 +32,11 @@ Commands for this plugin are always beginning with `/worlds` (you can also use `
 | `/worlds set permission <permissionstring>` | `worlds.admin.set` | `/worlds set permission you.arecool` | `/ws st permission you.arecool` | Only players with the permission `you.arecool` are allowed to join the world
 | `/worlds set gamemode <gamemodename>` | `worlds.admin.set` | `/worlds set gamemode creative` | `/ws st gamemode creative` | Set the gamemode of a world to `creative` (possible values are `survival`, `creative`, `adventure` or `spectator`)
 | `/worlds set build <value>` | `worlds.admin.set` | `/worlds set build true` | `/ws st build true` | Allow building in this world by setting the value to `true`
-| `/worlds set pvp <value>` | `worlds.admin.set` | `/worlds set pvp false` | `/ws st build true` | Disable PvP in this world by setting the value to `false`
-| `/worlds set damage <value>` | `worlds.admin.set` | `/worlds set damage true` | `/ws st build true` | Enable damage in this world by setting the value to `true`
-| `/worlds set drop <value>` | `worlds.admin.set` | `/worlds set drop false` | `/ws st build true` | Disable dropping items in this world by setting the value to `false`
-| `/worlds set hunger <value>` | `worlds.admin.set` | `/worlds set hunger true` | `/ws st build true` | Enable hunger in this world by setting the value to `true`
-| `/worlds set fly <value>` | `worlds.admin.set` | `/worlds set fly true` | `/ws st build true` | Allow flying in this world by setting the value to `true`
+| `/worlds set pvp <value>` | `worlds.admin.set` | `/worlds set pvp false` | `/ws st pvp true` | Disable PvP in this world by setting the value to `false`
+| `/worlds set damage <value>` | `worlds.admin.set` | `/worlds set damage true` | `/ws st damage true` | Enable damage in this world by setting the value to `true`
+| `/worlds set drop <value>` | `worlds.admin.set` | `/worlds set drop false` | `/ws st drop true` | Disable dropping items in this world by setting the value to `false`
+| `/worlds set hunger <value>` | `worlds.admin.set` | `/worlds set hunger true` | `/ws st hunger true` | Enable hunger in this world by setting the value to `true`
+| `/worlds set fly <value>` | `worlds.admin.set` | `/worlds set fly true` | `/ws st fly true` | Allow flying in this world by setting the value to `true`
 
 ## Unset flags
 | Command | Permission | Example | Short example | Example description |
