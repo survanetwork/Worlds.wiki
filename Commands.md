@@ -29,6 +29,7 @@ Commands for this plugin are always beginning with `/worlds` (you can also use `
 ## Set flags
 | Command | Permission | Example | Short example | Example description |
 | - | - | - | - | - |
+| `/worlds set` | `worlds.admin.set` | `/worlds set` | `/ws st` | List all flags in a world
 | `/worlds set permission <permissionstring>` | `worlds.admin.set` | `/worlds set permission you.arecool` | `/ws st permission you.arecool` | Only players with the permission `you.arecool` are allowed to join the world
 | `/worlds set gamemode <gamemodename>` | `worlds.admin.set` | `/worlds set gamemode creative` | `/ws st gamemode creative` | Set the gamemode of a world to `creative` (possible values are `survival`, `creative`, `adventure` or `spectator`)
 | `/worlds set build <value>` | `worlds.admin.set` | `/worlds set build true` | `/ws st build true` | Allow building in this world by setting the value to `true`
